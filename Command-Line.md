@@ -7,3 +7,12 @@
 
 ### 刪除檔案：
 rm -rf 刪除目錄底下所有檔案，rm -r 會一一詢問檔案是否刪除
+
+### 設定uuid：
+"C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" showhdinfo Ubuntu1404Server.vdi
+
+切到目的資料夾改後面的Ubuntu1404Server.vid即可，前面是VB的位置
+
+"C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" internalcommands sethduuid Ubuntu1404Server.vdi
+
+"C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" showhdinfo Ubuntu1404Server.vdi
