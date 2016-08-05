@@ -11,6 +11,11 @@
 ### 刪除檔案：
 rm -rf 刪除目錄底下所有檔案，rm -r 會一一詢問檔案是否刪除
 
+### scp用法：
+scp root@hadoop1-m:/xxx/yyy.pig . 
+
+. 當前目錄的意思，整句的意思就是ssh到指定機器，然後copy指定檔案到當前目錄 
+
 ### screen用法：
 
 [使用 Screen 指令操控 UNIX/Linux 終端機的教學與範例](https://blog.gtwang.org/linux/screen-command-examples-to-manage-linux-terminals/)
