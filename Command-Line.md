@@ -51,6 +51,7 @@ YUM
 sed
 
 ## sed -i '1,52d' 201603_warroom_data.sql
+## mysql warroom < 201609_warroom_data.sql
 
 yum list mysql-server
 
