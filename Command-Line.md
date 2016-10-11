@@ -32,12 +32,6 @@ scp root@hadoop1-m:/xxx/yyy.pig .
 ### 其他指令：
 sestatus
 
-time cat *.sql|mysql warroom
-
-cat *.sql > mysql warroom warroom_data
-
-cat *.sql|mysql warroom
-
 bzcat 201507_warroom_data.sql.bz2|mysql warroom
 
 check history of new VM
@@ -56,7 +50,7 @@ YUM
 
 sed
 
-sed -i '1,52d' 201603_warroom_data.sql
+## sed -i '1,52d' 201603_warroom_data.sql
 
 yum list mysql-server
 
