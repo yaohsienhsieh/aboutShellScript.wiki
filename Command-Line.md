@@ -170,3 +170,6 @@ wc [-clw][--help][--version][文件...]
 --version 显示版本信息。
 
 wc - l *  與  wc -l * 不一樣，要小心不要打錯
+
+### 用vim編輯器按到headline時，取消的方法no headline：
+:nohl
