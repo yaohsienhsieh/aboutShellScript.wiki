@@ -51,6 +51,7 @@ YUM
 sed
 
 ## handle warromdata
+## bunzip2 FileName.bz2
 ## sed -i '1,52d' 201603_warroom_data.sql
 ## mysql warroom < 201609_warroom_data.sql
 ## bash dump.sh(mysqldump -h 127.0.0.1 -u root --tab='./' --fields-terminated-by=',' warroom warroom_data
