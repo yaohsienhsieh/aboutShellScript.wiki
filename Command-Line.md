@@ -54,37 +54,13 @@ sed
 ## bunzip2 FileName.bz2
 ## sed -i '1,52d' 201603_warroom_data.sql
 ## mysql warroom < 201609_warroom_data.sql
-## bash dump.sh(mysqldump -h 127.0.0.1 -u root --tab='./' --fields-terminated-by=',' warroom warroom_data
-)
+## bash dump.sh(mysqldump -h 127.0.0.1 -u root --tab='./' --fields-terminated-by=',' warroom warroom_data)
 
 # mariadb
 ### show databases; 
 ### create database warroom;
 ### use warroom;
-### 
-CREATE TABLE `warroom_data` (
-  `ID` int(10) unsigned NOT NULL AUTO_INCREMENT,
-  `UID` int(20) NOT NULL,
-  `PID` int(20) NOT NULL,
-  `CID` varchar(20) COLLATE utf8_unicode_ci NOT NULL,
-  `Viewer_ID` varchar(80) COLLATE utf8_unicode_ci NOT NULL,
-  `Event_Date_Y` int(2) NOT NULL,
-  `Event_Date_M` int(2) NOT NULL,
-  `Event_Date_D` int(2) NOT NULL,
-  `Event_Date_H` int(2) NOT NULL,
-  `Event_Date_W` int(2) NOT NULL,
-  `Change_Time` int(4) NOT NULL DEFAULT '0',
-  `Play_Time` int(4) NOT NULL DEFAULT '0',
-  `Total_Time` int(4) NOT NULL DEFAULT '0',
-  `Embedded_URL` text COLLATE utf8_unicode_ci NOT NULL,
-  `CID_Event` int(10) NOT NULL,
-  `counter` varchar(50) COLLATE utf8_unicode_ci NOT NULL,
-  PRIMARY KEY (`ID`),
-  UNIQUE KEY `index_counter` (`PID`,`Viewer_ID`,`counter`,`Event_Date_Y`,`Event_Date_M`,`Event_Date_D`),
-  KEY `UID` (`UID`,`PID`,`Viewer_ID`,`Event_Date_Y`,`Event_Date_M`,`Event_Date_D`),
-  KEY `Event_Date_Y` (`Event_Date_Y`,`Event_Date_M`,`Event_Date_D`,`Event_Date_H`)
-) ENGINE=InnoDB AUTO_INCREMENT=2863524696 DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
-###
+
 
 yum list mysql-server
 
