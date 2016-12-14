@@ -1,6 +1,12 @@
 ## screen指令：
 [screen基本指令教學](http://ashkenazy.blogspot.tw/2013/05/screen.html)
 
+## 去除左右 ( )
+
+sed -i 's/(//g' part-r-00000
+
+sed -i 's/)//g' part-r-00000
+
 ## 執行背景程式：
 指令後面加個&，例如我要執行一個python程式，用背景執行的方式 $ python main.py &
 
